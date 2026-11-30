@@ -262,6 +262,14 @@ exploited by a malicious actuator.​
             A standalone PowerShell script that enumerates security issues on Siemens PCS 7 DCS servers, based on Siemens security guides. created by OTORIO
         </td> 
     </tr>
+    <tr>
+        <td>
+            <a href="https://github.com/Citedrelevance/breachspider-mcp" target="_blank">BreachSpider MCP</a>
+        </td>
+        <td>
+            Open-source (MIT) MCP server that matches ICS/OT devices by vendor, product and firmware version to the CVEs affecting that exact version, with the affected range, its source advisory (vendor CSAF, CISA ICS, NVD) and the vendor's fix or mitigation. Results that cannot be resolved are reported as needing review, never as clean.
+        </td> 
+    </tr>
 </table>
 
 ## Distributions
