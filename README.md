@@ -467,6 +467,14 @@ exploited by a malicious actuator.​
             Get the latest updates and alerts on Cyber Security and Compliance from Schneider Electric Software.
         </td> 
     </tr>
+    <tr>
+        <td>
+            <a href="https://brief.girder.in" target="_blank">Industrial Cyber Brief</a>
+        </td>
+        <td>
+            A free daily briefing on industrial (OT/ICS) cyber security news and advisories. Each item says what happened, who is affected, what to do and how soon. Available on the web, by email and as an RSS feed.
+        </td> 
+    </tr>
 </table>
 
 
