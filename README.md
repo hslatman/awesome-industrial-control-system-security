@@ -429,6 +429,14 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp" target="_blank">CISA KEV and NVD CVE MCP</a>
+        </td>
+        <td>
+            Open-source zero-key MCP server for querying CISA Known Exploited Vulnerabilities and NIST NVD CVE records by vendor or keyword (<a href="https://mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/" target="_blank">hosted docs</a>).
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://ics-cert.us-cert.gov/xml/rss.xml" target="_blank">ICS-CERT RSS Feed</a>
         </td>
         <td>
