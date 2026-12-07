@@ -52,7 +52,7 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
-            <a href="https://github.com/tarfouss3/dnp3/tree/main/dnp3-master" target="_blank">dnp3-master</a>
+            <a href="https://github.com/tarfouss3/dnp3" target="_blank">dnp3-master</a>
         </td>
         <td>
             Desktop GUI DNP3 master in Python. Polls an outstation, sends commands, decodes every frame field by field and supports Secure Authentication v5.
