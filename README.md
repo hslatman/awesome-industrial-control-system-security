@@ -192,6 +192,14 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
+            <a href="https://ruggedx.si" target="_blank">ruggedx</a>
+        </td>
+        <td>
+            Independent checks between AI agents and copilots and PLCs, HMIs and other OT equipment; holds changes for engineer approval; finds shadow AI. Commercial, with free browser tools: <a href="https://ruggedx.si/prompt-check.html" target="_blank">prompt check</a>, <a href="https://ruggedx.si/ai-server-checkup.html" target="_blank">AI server checkup</a> and <a href="https://ruggedx.si/model-scanner.html" target="_blank">model file lookup</a>.
+        </td> 
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/dw2102/S7Comm-Analyzer" target="_blank">S7Comm-Analyzer</a>
         </td>
         <td>
