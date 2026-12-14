@@ -167,6 +167,30 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/OTserverOtter/OTserver" target="_blank">OTserver</a>
+        </td>
+        <td>
+            OTserver is an asset inventory tool for OT networks. It stores device records, site layouts, and change history. It imports scan files from OTserver Otter, Siemens PRONETA, and Nmap, and checks device records against vulnerability feeds.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <a href="https://github.com/OTserverOtter/OTserver-micro-otter" target="_blank">OTserver Micro-Otter</a>
+        </td>
+        <td>
+            OTserver Micro-Otter is a host inventory agent for Linux and Windows. It collects hardware, operating system, network, and software data on a host and serves it over HTTPS as a read-only JSON API for OTserver Otter.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <a href="https://github.com/OTserverOtter/OTserver-otter" target="_blank">OTserver Otter</a>
+        </td>
+        <td>
+            OTserver Otter is a discovery tool for Windows and Linux. It sends read-only requests over industrial and network protocols (such as PROFINET, S7, EtherNet/IP, BACnet, DNP3, OPC UA, and SNMP) to collect device details and network links, and exports the results as JSON for OTserver.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/SCADACS/PLCinject" target="_blank">PLCinject</a>
         </td>
         <td>
