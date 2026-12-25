@@ -262,6 +262,14 @@ exploited by a malicious actuator.​
             A standalone PowerShell script that enumerates security issues on Siemens PCS 7 DCS servers, based on Siemens security guides. created by OTORIO
         </td> 
     </tr>
+    <tr>
+        <td>
+            <a href="https://github.com/ofraMesseJ/qnsai-constraint-bench" target="_blank">qnsai-constraint-bench</a>
+        </td>
+        <td>
+            Zero-dependency Rust neuro-symbolic safety envelope verifier and deterministic QUBO optimizer with C-ABI FFI. Evaluates proposed robot and industrial control actions (3D kinematics, actuator torque, power draw, battery reserve, and collision clearance) against hard symbolic invariants with zero heap allocations on the hot path.
+        </td>
+	</tr>
 </table>
 
 ## Distributions
