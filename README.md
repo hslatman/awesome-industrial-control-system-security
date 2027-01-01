@@ -100,6 +100,14 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/AmirMA-git/ics-packet-guard" target="_blank">ics-packet-guard</a>
+        </td>
+        <td>
+            Passive, zero-dependency C++20 deep packet inspector for Modbus TCP (502) and Siemens S7comm (102) libpcap captures, with MITRE ATT&amp;CK for ICS alerting and an offline SCADA telemetry HMI.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/woj-ciech/Kamerka-GUI" target="_blank">ꓘamerka GUI</a>
         </td>
         <td>
