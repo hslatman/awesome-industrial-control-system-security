@@ -208,6 +208,14 @@ exploited by a malicious actuator.​
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/gocortexio/signalbench" target="_blank">SignalBench</a>
+        </td>
+        <td>
+            SignalBench is an open source Linux tool that generates OT attack traffic for testing detections. It runs MITRE ATT&CK for ICS techniques, such as stopping a PLC, over protocols including S7comm, Modbus/TCP, IEC 60870-5-104, IEC 61850 MMS, DNP3, EtherNet/IP and TriStation, and simulates the traffic of ICS malware such as Industroyer, FrostyGoop and TRITON. No real controller is needed: ICS traffic goes only to the project's online sinkhole, a lab sinkhole you name, or another host running SignalBench. It also covers ATT&CK Enterprise, where many techniques act on the host itself, so run it in a lab. The project website can be found <a href="https://signalbench.gocortex.io/" target="_blank">here</a>.
+        </td> 
+    </tr>
+    <tr>
+        <td>
             <a href="https://github.com/mssabr01/sixnet-tools" target="_blank">sixnet-tools</a>
         </td>
         <td>
