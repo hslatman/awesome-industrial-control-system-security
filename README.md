@@ -724,6 +724,14 @@ Industrial Control System Cyber Security</a>
     </tr>
     <tr>
         <td>
+            <a href="https://github.com/gocortexio/gocortexbrokenbank" target="_blank">Broken Bank</a>
+        </td>
+        <td>
+            Broken Bank is an intentionally vulnerable OT training lab that runs in containers. It simulates a bank branch's power, building management and fire safety systems over Modbus/TCP, BACnet/IP, MQTT and S7comm, with a web HMI and no authentication. Learners can open the supply breaker, force a safety sensor or change a trip point, watch the result in the HMI, and practise detection with the logs. Attacks can also start from the bank's vulnerable web apps. Run it only on an isolated network, never next to real controllers. The project website can be found <a href="https://brokenbank.gocortex.io/" target="_blank">here</a>.
+        </td> 
+    </tr>
+    <tr>
+        <td>
             <a href="https://icscsi.org/" target="_blank">Industrial Control System Cyber Security Institute</a>
         </td>
         <td>
